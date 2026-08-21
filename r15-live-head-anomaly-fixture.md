@@ -1,3 +1,3 @@
 # R1.5 live-head anomaly fixture
 
-state: A
+state: B
